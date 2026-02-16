@@ -4,8 +4,8 @@ I work with fancy computer stuff called Machine and Deep Learning. I try to unde
 
 Skills: Python, C++, SQL
 
-- 🔭 I’m currently working on Brain disease detection using MRI 
-- 🌱 I’m currently learning PyTorch  
+- 🔭 I’m currently working on an AI Article Processing Agent (n8n-based).  
+- 🌱 I’m currently learning n8n, streamlit and FastAPI.  
 - 💬 Ask me about Anime as I love to talk about it  
 - 📫 How to reach me: hossain.limuu@gmail.com 
 

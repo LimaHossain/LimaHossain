@@ -13,7 +13,8 @@ I am a Computer Vision Engineer working with Machine Learning and Deep Learning.
 
 ## Current focus
 
-- Building an AI article-processing agent with n8n
+- Building an AI Marketing Agent & Real-time Bangla Sign Language (BdSL) recognition
+- Research ongoing Residual-Risk Estimation for Attack-Tree-Guided Security Testing
 - Developing skills in n8n, Streamlit and FastAPI
 - Software quality assurance: unit, API, integration and browser testing
 

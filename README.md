@@ -22,10 +22,10 @@ I work with **Machine Learning** and **Deep Learning**, with a focus on computer
 
 ### Current work
 
-- 🔭 Building an **AI Marketing Agent** and **real-time Bangla Sign Language (BdSL) recognition**
-- 🔬 Researching **residual-risk estimation for attack-tree-guided security testing**
-- 🌱 Developing skills in **n8n, Streamlit and FastAPI**
-- 🧪 Software quality assurance: unit, API, integration and browser testing
+-  Building an **AI Marketing Agent** and **real-time Bangla Sign Language (BdSL) recognition**
+-  Researching **residual-risk estimation for attack-tree-guided security testing**
+-  Developing skills in **n8n, Streamlit and FastAPI**
+-  Software quality assurance: unit, API, integration and browser testing
 
 <br>
 

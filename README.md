@@ -16,7 +16,7 @@
 
 <br>
 
-## ✨ About
+## About
 
 I work with **Machine Learning** and **Deep Learning**, with a focus on computer vision: how intelligent systems interpret what they see. I enjoy turning models into working products, from **multi-agent AI systems** to real-time recognition, and I back them with systematic **software testing**. My research interests include **security testing** and risk estimation.
 
@@ -29,7 +29,7 @@ I work with **Machine Learning** and **Deep Learning**, with a focus on computer
 
 <br>
 
-## 🧰 Tech stack
+## Tech stack
 
 <table>
 <tr>
@@ -77,7 +77,7 @@ I work with **Machine Learning** and **Deep Learning**, with a focus on computer
 
 <br>
 
-## 🚀 Featured projects
+## Featured projects
 
 <table>
 <tr>
